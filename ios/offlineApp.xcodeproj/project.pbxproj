@@ -7,10 +7,20 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		0C80B921A6F3F58F76C31292 /* libPods-offlineApp.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5DCACB8F33CDC322A6C60F78 /* libPods-offlineApp.a */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		1EAA410B7AA5A2930E6D28C9 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
+		1F0AD05FB0CD42FF92804B45 /* PoppinsBlack.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 52F1E2157E7A46F594C09F0E /* PoppinsBlack.ttf */; };
+		2D6A55A12EB1447000598B5D /* main.jsbundle in Resources */ = {isa = PBXBuildFile; fileRef = 2D6A55A02EB1447000598B5D /* main.jsbundle */; };
+		3599D7A4793542FB9D7A7937 /* PoppinsSemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = BCD0D275080F4CCBB0CB9B5E /* PoppinsSemiBold.ttf */; };
+		40513357F53B4D3D9EEDF242 /* PoppinsBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F3CF3530C02F4CCC8B77CDA9 /* PoppinsBold.ttf */; };
+		59E2CCA1C4D84991AB73DB6F /* RobotoRegular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F8A228D9FADA44EEB950B19D /* RobotoRegular.ttf */; };
+		6D4306FAA197410CA2F673A7 /* RobotoBlack.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4550BC3249F8471992DA52E2 /* RobotoBlack.ttf */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
+		76A05F1FDC4D484FABE60692 /* PoppinsLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FB33CF94285044CC8FB87D43 /* PoppinsLight.ttf */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		866972E9C17C4D068F3A7972 /* PoppinsRegular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C37AA973E43246CFA2F6C7C5 /* PoppinsRegular.ttf */; };
+		A3EE8AB5A1F065D8E7464C13 /* libPods-offlineApp.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 945DD93EF35F7AF35FCCF4CC /* libPods-offlineApp.a */; };
+		B60D31E80842425BB46E0AC1 /* RobotoBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 455879CE3713404396B6A7C7 /* RobotoBold.ttf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -18,12 +28,22 @@
 		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = offlineApp/Images.xcassets; sourceTree = "<group>"; };
 		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = offlineApp/Info.plist; sourceTree = "<group>"; };
 		13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = offlineApp/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
-		3B4392A12AC88292D35C810B /* Pods-offlineApp.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-offlineApp.debug.xcconfig"; path = "Target Support Files/Pods-offlineApp/Pods-offlineApp.debug.xcconfig"; sourceTree = "<group>"; };
-		5709B34CF0A7D63546082F79 /* Pods-offlineApp.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-offlineApp.release.xcconfig"; path = "Target Support Files/Pods-offlineApp/Pods-offlineApp.release.xcconfig"; sourceTree = "<group>"; };
-		5DCACB8F33CDC322A6C60F78 /* libPods-offlineApp.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-offlineApp.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		2D1C4EFB2EBD0A04001E505E /* assets */ = {isa = PBXFileReference; lastKnownFileType = folder; path = assets; sourceTree = "<group>"; };
+		2D6A55A02EB1447000598B5D /* main.jsbundle */ = {isa = PBXFileReference; lastKnownFileType = text; path = main.jsbundle; sourceTree = "<group>"; };
+		311A35D8D6594EE14562E1D3 /* Pods-offlineApp.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-offlineApp.release.xcconfig"; path = "Target Support Files/Pods-offlineApp/Pods-offlineApp.release.xcconfig"; sourceTree = "<group>"; };
+		4550BC3249F8471992DA52E2 /* RobotoBlack.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = RobotoBlack.ttf; path = ../src/assets/fonts/RobotoBlack.ttf; sourceTree = "<group>"; };
+		455879CE3713404396B6A7C7 /* RobotoBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = RobotoBold.ttf; path = ../src/assets/fonts/RobotoBold.ttf; sourceTree = "<group>"; };
+		52F1E2157E7A46F594C09F0E /* PoppinsBlack.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = PoppinsBlack.ttf; path = ../src/assets/fonts/PoppinsBlack.ttf; sourceTree = "<group>"; };
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = offlineApp/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = offlineApp/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		945DD93EF35F7AF35FCCF4CC /* libPods-offlineApp.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-offlineApp.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		BCD0D275080F4CCBB0CB9B5E /* PoppinsSemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = PoppinsSemiBold.ttf; path = ../src/assets/fonts/PoppinsSemiBold.ttf; sourceTree = "<group>"; };
+		C37AA973E43246CFA2F6C7C5 /* PoppinsRegular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = PoppinsRegular.ttf; path = ../src/assets/fonts/PoppinsRegular.ttf; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		F3CF3530C02F4CCC8B77CDA9 /* PoppinsBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = PoppinsBold.ttf; path = ../src/assets/fonts/PoppinsBold.ttf; sourceTree = "<group>"; };
+		F5C8EDBAFA6B4ADDAC0D4C89 /* Pods-offlineApp.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-offlineApp.debug.xcconfig"; path = "Target Support Files/Pods-offlineApp/Pods-offlineApp.debug.xcconfig"; sourceTree = "<group>"; };
+		F8A228D9FADA44EEB950B19D /* RobotoRegular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = RobotoRegular.ttf; path = ../src/assets/fonts/RobotoRegular.ttf; sourceTree = "<group>"; };
+		FB33CF94285044CC8FB87D43 /* PoppinsLight.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = PoppinsLight.ttf; path = ../src/assets/fonts/PoppinsLight.ttf; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -31,7 +51,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				0C80B921A6F3F58F76C31292 /* libPods-offlineApp.a in Frameworks */,
+				A3EE8AB5A1F065D8E7464C13 /* libPods-offlineApp.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -54,7 +74,7 @@
 			isa = PBXGroup;
 			children = (
 				ED297162215061F000B7C4FE /* JavaScriptCore.framework */,
-				5DCACB8F33CDC322A6C60F78 /* libPods-offlineApp.a */,
+				945DD93EF35F7AF35FCCF4CC /* libPods-offlineApp.a */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -69,11 +89,14 @@
 		83CBB9F61A601CBA00E9B192 = {
 			isa = PBXGroup;
 			children = (
+				2D1C4EFB2EBD0A04001E505E /* assets */,
+				2D6A55A02EB1447000598B5D /* main.jsbundle */,
 				13B07FAE1A68108700A75B9A /* offlineApp */,
 				832341AE1AAA6A7D00B99B32 /* Libraries */,
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				E8C6DF48509A455A87F1F283 /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -91,10 +114,25 @@
 		BBD78D7AC51CEA395F1C20DB /* Pods */ = {
 			isa = PBXGroup;
 			children = (
-				3B4392A12AC88292D35C810B /* Pods-offlineApp.debug.xcconfig */,
-				5709B34CF0A7D63546082F79 /* Pods-offlineApp.release.xcconfig */,
+				F5C8EDBAFA6B4ADDAC0D4C89 /* Pods-offlineApp.debug.xcconfig */,
+				311A35D8D6594EE14562E1D3 /* Pods-offlineApp.release.xcconfig */,
 			);
 			path = Pods;
+			sourceTree = "<group>";
+		};
+		E8C6DF48509A455A87F1F283 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				52F1E2157E7A46F594C09F0E /* PoppinsBlack.ttf */,
+				F3CF3530C02F4CCC8B77CDA9 /* PoppinsBold.ttf */,
+				FB33CF94285044CC8FB87D43 /* PoppinsLight.ttf */,
+				C37AA973E43246CFA2F6C7C5 /* PoppinsRegular.ttf */,
+				BCD0D275080F4CCBB0CB9B5E /* PoppinsSemiBold.ttf */,
+				4550BC3249F8471992DA52E2 /* RobotoBlack.ttf */,
+				455879CE3713404396B6A7C7 /* RobotoBold.ttf */,
+				F8A228D9FADA44EEB950B19D /* RobotoRegular.ttf */,
+			);
+			name = Resources;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -104,13 +142,13 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "offlineApp" */;
 			buildPhases = (
-				C38B50BA6285516D6DCD4F65 /* [CP] Check Pods Manifest.lock */,
+				D17125CA8A72BF10731C1941 /* [CP] Check Pods Manifest.lock */,
 				13B07F871A680F5B00A75B9A /* Sources */,
 				13B07F8C1A680F5B00A75B9A /* Frameworks */,
 				13B07F8E1A680F5B00A75B9A /* Resources */,
 				00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */,
-				00EEFC60759A1932668264C0 /* [CP] Embed Pods Frameworks */,
-				E235C05ADACE081382539298 /* [CP] Copy Pods Resources */,
+				5CFE75FD75C9B55E0A9B1CED /* [CP] Embed Pods Frameworks */,
+				52AE531F1A1F601AB28DA630 /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
@@ -157,8 +195,18 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2D6A55A12EB1447000598B5D /* main.jsbundle in Resources */,
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				1EAA410B7AA5A2930E6D28C9 /* PrivacyInfo.xcprivacy in Resources */,
+				1F0AD05FB0CD42FF92804B45 /* PoppinsBlack.ttf in Resources */,
+				40513357F53B4D3D9EEDF242 /* PoppinsBold.ttf in Resources */,
+				76A05F1FDC4D484FABE60692 /* PoppinsLight.ttf in Resources */,
+				866972E9C17C4D068F3A7972 /* PoppinsRegular.ttf in Resources */,
+				3599D7A4793542FB9D7A7937 /* PoppinsSemiBold.ttf in Resources */,
+				6D4306FAA197410CA2F673A7 /* RobotoBlack.ttf in Resources */,
+				B60D31E80842425BB46E0AC1 /* RobotoBold.ttf in Resources */,
+				59E2CCA1C4D84991AB73DB6F /* RobotoRegular.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -181,7 +229,24 @@
 			shellPath = /bin/sh;
 			shellScript = "set -e\n\nWITH_ENVIRONMENT=\"$REACT_NATIVE_PATH/scripts/xcode/with-environment.sh\"\nREACT_NATIVE_XCODE=\"$REACT_NATIVE_PATH/scripts/react-native-xcode.sh\"\n\n/bin/sh -c \"$WITH_ENVIRONMENT $REACT_NATIVE_XCODE\"\n";
 		};
-		00EEFC60759A1932668264C0 /* [CP] Embed Pods Frameworks */ = {
+		52AE531F1A1F601AB28DA630 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-offlineApp/Pods-offlineApp-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-offlineApp/Pods-offlineApp-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-offlineApp/Pods-offlineApp-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		5CFE75FD75C9B55E0A9B1CED /* [CP] Embed Pods Frameworks */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -198,7 +263,7 @@
 			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-offlineApp/Pods-offlineApp-frameworks.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
-		C38B50BA6285516D6DCD4F65 /* [CP] Check Pods Manifest.lock */ = {
+		D17125CA8A72BF10731C1941 /* [CP] Check Pods Manifest.lock */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -220,23 +285,6 @@
 			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
 			showEnvVarsInLog = 0;
 		};
-		E235C05ADACE081382539298 /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-offlineApp/Pods-offlineApp-resources-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Copy Pods Resources";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-offlineApp/Pods-offlineApp-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-offlineApp/Pods-offlineApp-resources.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
 /* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
@@ -253,7 +301,7 @@
 /* Begin XCBuildConfiguration section */
 		13B07F941A680F5B00A75B9A /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 3B4392A12AC88292D35C810B /* Pods-offlineApp.debug.xcconfig */;
+			baseConfigurationReference = F5C8EDBAFA6B4ADDAC0D4C89 /* Pods-offlineApp.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
@@ -281,7 +329,7 @@
 		};
 		13B07F951A680F5B00A75B9A /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 5709B34CF0A7D63546082F79 /* Pods-offlineApp.release.xcconfig */;
+			baseConfigurationReference = 311A35D8D6594EE14562E1D3 /* Pods-offlineApp.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
@@ -374,7 +422,10 @@
 					"-DFOLLY_CFG_NO_COROUTINES=1",
 					"-DFOLLY_HAVE_CLOCK_GETTIME=1",
 				);
+				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
 				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				USE_HERMES = true;
 			};
 			name = Debug;
 		};
@@ -439,7 +490,9 @@
 					"-DFOLLY_CFG_NO_COROUTINES=1",
 					"-DFOLLY_HAVE_CLOCK_GETTIME=1",
 				);
+				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
 				SDKROOT = iphoneos;
+				USE_HERMES = true;
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
